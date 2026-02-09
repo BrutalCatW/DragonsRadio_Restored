@@ -1,0 +1,400 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.13/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Calculating task graph as configuration cache cannot be reused because cached version information for com.gtnewhorizons:gtnhgradle:1.+ has expired.
+
+> Configure project :
+[DEPRECATION NOTICE] Support for running Gradle using Java versions older than 21 with the RetroFuturaGradle plugin is scheduled to be removed, please upgrade your local and CI workflow Java version to 21 or newer. This does NOT mean that mod code has to use newer Java, the Gradle process itself will require Java 21 but the compiler and mod code can keep on using Java 8.
+This mod must be version controlled by Git AND the repository must provide at least one Git tag,
+or the VERSION override must be set! (Do NOT download from GitHub using the ZIP option, instead
+clone the repository, see https://gtnh.miraheze.org/wiki/Development for details.
+
+If you don't want Git-based versioning, you can also replace it with a custom mechanism by setting
+gtnh.modules.gitVersion = false
+in your project's gradle.properties file, and populating project.ext.modVersion with a valid string in your buildscript.
+
+Version override set to NO-GIT-TAG-SET!
+You might want to check out './gradlew :faq' if your build fails.
+Build script update from 1.0.40 to 1.0.49 available! Run ./gradlew updateBuildScript
+
+> Task :extractDependencyATs SKIPPED
+> Task :downloadVanillaJars SKIPPED
+> Task :downloadFernflower SKIPPED
+> Task :generateForgeSrgMappings SKIPPED
+> Task :processInjectedTagsResources NO-SOURCE
+> Task :processApiResources NO-SOURCE
+> Task :processMcLauncherResources NO-SOURCE
+> Task :extractNatives2 UP-TO-DATE
+> Task :injectTags UP-TO-DATE
+> Task :createMcLauncherFiles UP-TO-DATE
+> Task :compileInjectedTagsJava UP-TO-DATE
+> Task :compileMcLauncherJava UP-TO-DATE
+> Task :mcLauncherClasses UP-TO-DATE
+> Task :injectedTagsClasses UP-TO-DATE
+> Task :mergeVanillaSidedJars SKIPPED
+> Task :deobfuscateMergedJarToSrg SKIPPED
+> Task :decompileSrgJar SKIPPED
+> Task :cleanupDecompSrgJar SKIPPED
+> Task :patchDecompiledJar SKIPPED
+> Task :applySourceAccessTransformers SKIPPED
+> Task :remapDecompiledJar SKIPPED
+> Task :decompressDecompiledSources UP-TO-DATE
+> Task :processPatchedMcResources UP-TO-DATE
+> Task :compilePatchedMcJava UP-TO-DATE
+> Task :patchedMcClasses UP-TO-DATE
+> Task :compileApiJava NO-SOURCE
+> Task :apiClasses UP-TO-DATE
+
+> Task :compileJava
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\GuiRadio.java:88: error: cannot find symbol
+                    event.button.playPressSound(this.mc.getSoundHandler());
+                                ^
+  symbol:   method playPressSound(net.minecraft.client.audio.SoundHandler)
+  location: variable button of type net.minecraft.client.gui.GuiButton
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:167: error: cannot find symbol
+        if (this.radio.func_145831_w().field_73011_w.field_76574_g == 0) {
+                      ^
+  symbol:   method func_145831_w()
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:183: error: cannot find symbol
+                this.field_146289_q,
+                    ^
+  symbol: variable field_146289_q
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:188: error: cannot find symbol
+        this.streamTextBox.func_146203_f(1000);
+                          ^
+  symbol:   method func_146203_f(int)
+  location: variable streamTextBox of type eu.thesociety.DragonbornSR.DragonsRadioMod.Gui.DRMGuiTextField
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:195: error: cannot find symbol
+        this.volumeBox = new DRMGuiTextField(this.field_146289_q, this.width / 2 - 6, this.height / 2 - 5 + 4, 50, 20);
+                                                 ^
+  symbol: variable field_146289_q
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:196: error: cannot find symbol
+        this.volumeBox.func_146203_f(2);
+                      ^
+  symbol:   method func_146203_f(int)
+  location: variable volumeBox of type eu.thesociety.DragonbornSR.DragonsRadioMod.Gui.DRMGuiTextField
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:201: error: cannot find symbol
+        this.streamTextBox.func_146178_a();
+                          ^
+  symbol:   method func_146178_a()
+  location: variable streamTextBox of type eu.thesociety.DragonbornSR.DragonsRadioMod.Gui.DRMGuiTextField
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:202: error: cannot find symbol
+        this.volumeBox.func_146178_a();
+                      ^
+  symbol:   method func_146178_a()
+  location: variable volumeBox of type eu.thesociety.DragonbornSR.DragonsRadioMod.Gui.DRMGuiTextField
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:203: error: cannot find symbol
+        if (this.radio.func_145837_r()) {
+                      ^
+  symbol:   method func_145837_r()
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:278: error: cannot find symbol
+        this.streamTextBox.func_146194_f();
+                          ^
+  symbol:   method func_146194_f()
+  location: variable streamTextBox of type eu.thesociety.DragonbornSR.DragonsRadioMod.Gui.DRMGuiTextField
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:279: error: cannot find symbol
+        this.volumeBox.func_146194_f();
+                      ^
+  symbol:   method func_146194_f()
+  location: variable volumeBox of type eu.thesociety.DragonbornSR.DragonsRadioMod.Gui.DRMGuiTextField
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:295: error: cannot find symbol
+                            (double) this.radio.field_145851_c,
+                                               ^
+  symbol:   variable field_145851_c
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:296: error: cannot find symbol
+                            (double) this.radio.field_145848_d,
+                                               ^
+  symbol:   variable field_145848_d
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:297: error: cannot find symbol
+                            (double) this.radio.field_145849_e,
+                                               ^
+  symbol:   variable field_145849_e
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:298: error: cannot find symbol
+                            this.radio.func_145831_w(),
+                                      ^
+  symbol:   method func_145831_w()
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:312: error: cannot find symbol
+                                (double) this.radio.field_145851_c,
+                                                   ^
+  symbol:   variable field_145851_c
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:313: error: cannot find symbol
+                                (double) this.radio.field_145848_d,
+                                                   ^
+  symbol:   variable field_145848_d
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:314: error: cannot find symbol
+                                (double) this.radio.field_145849_e,
+                                                   ^
+  symbol:   variable field_145849_e
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:315: error: cannot find symbol
+                                this.radio.func_145831_w(),
+                                          ^
+  symbol:   method func_145831_w()
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:329: error: cannot find symbol
+                                (double) this.radio.field_145851_c,
+                                                   ^
+  symbol:   variable field_145851_c
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:330: error: cannot find symbol
+                                (double) this.radio.field_145848_d,
+                                                   ^
+  symbol:   variable field_145848_d
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:331: error: cannot find symbol
+                                (double) this.radio.field_145849_e,
+                                                   ^
+  symbol:   variable field_145849_e
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:332: error: cannot find symbol
+                                this.radio.func_145831_w(),
+                                          ^
+  symbol:   method func_145831_w()
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:351: error: method setCursorPositionZero in class net.minecraft.client.gui.GuiTextField cannot be applied to given types;
+                this.streamTextBox.setCursorPositionZero(0);
+                                  ^
+  required: no arguments
+  found: int
+  reason: actual and formal argument lists differ in length
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:367: error: method setCursorPositionZero in class net.minecraft.client.gui.GuiTextField cannot be applied to given types;
+                this.streamTextBox.setCursorPositionZero(0);
+                                  ^
+  required: no arguments
+  found: int
+  reason: actual and formal argument lists differ in length
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:375: error: method setCursorPositionZero in class net.minecraft.client.gui.GuiTextField cannot be applied to given types;
+            this.streamTextBox.setCursorPositionZero(0);
+                              ^
+  required: no arguments
+  found: int
+  reason: actual and formal argument lists differ in length
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:418: error: cannot find symbol
+                                (double) this.radio.field_145851_c,
+                                                   ^
+  symbol:   variable field_145851_c
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:419: error: cannot find symbol
+                                (double) this.radio.field_145848_d,
+                                                   ^
+  symbol:   variable field_145848_d
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:420: error: cannot find symbol
+                                (double) this.radio.field_145849_e,
+                                                   ^
+  symbol:   variable field_145849_e
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:421: error: cannot find symbol
+                                this.radio.func_145831_w(),
+                                          ^
+  symbol:   method func_145831_w()
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:429: error: cannot find symbol
+                                (double) this.radio.field_145851_c,
+                                                   ^
+  symbol:   variable field_145851_c
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:430: error: cannot find symbol
+                                (double) this.radio.field_145848_d,
+                                                   ^
+  symbol:   variable field_145848_d
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:431: error: cannot find symbol
+                                (double) this.radio.field_145849_e,
+                                                   ^
+  symbol:   variable field_145849_e
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:432: error: cannot find symbol
+                                this.radio.func_145831_w(),
+                                          ^
+  symbol:   method func_145831_w()
+  location: variable radio of type eu.thesociety.DragonbornSR.DragonsRadioMod.Block.TileEntity.TileEntityRadio
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:443: error: cannot find symbol
+        this.streamTextBox.func_146192_a(par1, par2, par3);
+                          ^
+  symbol:   method func_146192_a(int,int,int)
+  location: variable streamTextBox of type eu.thesociety.DragonbornSR.DragonsRadioMod.Gui.DRMGuiTextField
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\NGuiRadio.java:448: error: cannot find symbol
+        this.streamTextBox.func_146201_a(par1, par2);
+                          ^
+  symbol:   method func_146201_a(char,int)
+  location: variable streamTextBox of type eu.thesociety.DragonbornSR.DragonsRadioMod.Gui.DRMGuiTextField
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:39: error: cannot find symbol
+        if (!this.field_146124_l) {
+                 ^
+  symbol: variable field_146124_l
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:49: error: cannot find symbol
+        if (this.field_146125_m) {
+                ^
+  symbol: variable field_146125_m
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:49: error: illegal start of type
+        if (this.field_146125_m) {
+           ^
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:50: error: cannot find symbol
+            FontRenderer fontrenderer = p_146112_1_.field_71466_p;
+                                                   ^
+  symbol:   variable field_71466_p
+  location: variable p_146112_1_ of type net.minecraft.client.Minecraft
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:51: error: cannot find symbol
+            p_146112_1_.func_110434_K().bindTexture(this.DRMbuttonTextures);
+                       ^
+  symbol:   method func_110434_K()
+  location: variable p_146112_1_ of type net.minecraft.client.Minecraft
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:53: error: cannot find symbol
+            this.field_146123_n = p_146112_2_ >= this.field_146128_h && p_146112_3_ >= this.field_146129_i
+                                                     ^
+  symbol: variable field_146128_h
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:53: error: cannot find symbol
+            this.field_146123_n = p_146112_2_ >= this.field_146128_h && p_146112_3_ >= this.field_146129_i
+                                                                                           ^
+  symbol: variable field_146129_i
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:54: error: cannot find symbol
+                    && p_146112_2_ < this.field_146128_h + this.field_146120_f
+                                         ^
+  symbol: variable field_146128_h
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:54: error: cannot find symbol
+                    && p_146112_2_ < this.field_146128_h + this.field_146120_f
+                                                               ^
+  symbol: variable field_146120_f
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:55: error: cannot find symbol
+                    && p_146112_3_ < this.field_146129_i + this.field_146121_g;
+                                         ^
+  symbol: variable field_146129_i
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:55: error: cannot find symbol
+                    && p_146112_3_ < this.field_146129_i + this.field_146121_g;
+                                                               ^
+  symbol: variable field_146121_g
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:58: error: cannot find symbol
+            OpenGlHelper.func_148821_a(770, 771, 1, 0);
+                        ^
+  symbol:   method func_148821_a(int,int,int,int)
+  location: class net.minecraft.client.renderer.OpenGlHelper
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:61: error: cannot find symbol
+                    this.field_146128_h,
+                        ^
+  symbol: variable field_146128_h
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:62: error: cannot find symbol
+                    this.field_146129_i,
+                        ^
+  symbol: variable field_146129_i
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:64: error: cannot find symbol
+                    this.offy + k * Math.round((float) (this.field_146121_g / 2)),
+                                                            ^
+  symbol: variable field_146121_g
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:65: error: cannot find symbol
+                    this.field_146120_f,
+                        ^
+  symbol: variable field_146120_f
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:66: error: cannot find symbol
+                    this.field_146121_g);
+                        ^
+  symbol: variable field_146121_g
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:67: error: cannot find symbol
+            this.func_146119_b(p_146112_1_, p_146112_2_, p_146112_3_);
+                ^
+  symbol: method func_146119_b(net.minecraft.client.Minecraft,int,int)
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:71: error: cannot find symbol
+            } else if (!this.field_146124_l) {
+                            ^
+  symbol: variable field_146124_l
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:79: error: cannot find symbol
+                    this.field_146126_j,
+                        ^
+  symbol: variable field_146126_j
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:80: error: cannot find symbol
+                    this.field_146128_h + this.field_146120_f / 2,
+                        ^
+  symbol: variable field_146128_h
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:80: error: cannot find symbol
+                    this.field_146128_h + this.field_146120_f / 2,
+                                              ^
+  symbol: variable field_146120_f
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:81: error: cannot find symbol
+                    this.field_146129_i + (this.field_146121_g - 8) / 2,
+                        ^
+  symbol: variable field_146129_i
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiButton.java:81: error: cannot find symbol
+                    this.field_146129_i + (this.field_146121_g - 8) / 2,
+                                               ^
+  symbol: variable field_146121_g
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Gui\DRMGuiTextField.java:18: error: cannot find symbol
+        this.func_146185_a(false);
+            ^
+  symbol: method func_146185_a(boolean)
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntitySpeaker.java:9: error: cannot find symbol
+        super.func_145839_a(par1NBTTagCompound);
+             ^
+  symbol: method func_145839_a(net.minecraft.nbt.NBTTagCompound)
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntitySpeaker.java:13: error: cannot find symbol
+        super.func_145841_b(par1NBTTagCompound);
+             ^
+  symbol: method func_145841_b(net.minecraft.nbt.NBTTagCompound)
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\ContentRegistry.java:40: error: cannot find symbol
+                        new ItemStack(Items.redstone), 'z', new ItemStack(Items.noteblock) });
+                                                                               ^
+  symbol:   variable noteblock
+  location: class net.minecraft.init.Items
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\ContentRegistry.java:53: error: cannot find symbol
+                new Object[] { "  x", "  y", "  z", 'x', new ItemStack(Items.noteblock), 'y',
+                                                                            ^
+  symbol:   variable noteblock
+  location: class net.minecraft.init.Items
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\ContentRegistry.java:54: error: cannot find symbol
+                        new ItemStack(Items.noteblock), 'z', new ItemStack(Items.stick) });
+                                           ^
+  symbol:   variable noteblock
+  location: class net.minecraft.init.Items
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Item\ItemDragonsRadioTuner.java:24: error: cannot find symbol
+        this.func_77625_d(1);
+            ^
+  symbol: method func_77625_d(int)
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Item\ItemDragonsRadioTuner.java:25: error: cannot find symbol
+        this.func_77655_b("DragonsRadioTuner");
+            ^
+  symbol: method func_77655_b(java.lang.String)
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Item\ItemDragonsRadioTuner.java:26: error: cannot find symbol
+        this.func_111206_d("DragonsRadioMod:ItemDragonsRadioTuner");
+            ^
+  symbol: method func_111206_d(java.lang.String)
+Note: C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\javazoom\jl\converter\RiffFile.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+69 errors
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///C:/UM/NEIDS/DragonsRadio_Restored/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\GuiRadio.java:88: error: cannot find symbol
+                      event.button.playPressSound(this.mc.getSoundHandler());
+                                  ^
+    symbol:   method playPressSound(net.minecraft.client.audio.SoundHandler)
+    location: variable button of type net.minecraft.client.gui.GuiButton
+  69 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 20s
+9 actionable tasks: 1 executed, 8 up-to-date
+Configuration cache entry stored.

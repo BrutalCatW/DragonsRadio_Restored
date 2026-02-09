@@ -1,0 +1,596 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.13/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Calculating task graph as no cached configuration is available for tasks: build
+
+> Configure project :
+[DEPRECATION NOTICE] Support for running Gradle using Java versions older than 21 with the RetroFuturaGradle plugin is scheduled to be removed, please upgrade your local and CI workflow Java version to 21 or newer. This does NOT mean that mod code has to use newer Java, the Gradle process itself will require Java 21 but the compiler and mod code can keep on using Java 8.
+This mod must be version controlled by Git AND the repository must provide at least one Git tag,
+or the VERSION override must be set! (Do NOT download from GitHub using the ZIP option, instead
+clone the repository, see https://gtnh.miraheze.org/wiki/Development for details.
+
+If you don't want Git-based versioning, you can also replace it with a custom mechanism by setting
+gtnh.modules.gitVersion = false
+in your project's gradle.properties file, and populating project.ext.modVersion with a valid string in your buildscript.
+
+Version override set to NO-GIT-TAG-SET!
+You might want to check out './gradlew :faq' if your build fails.
+Build script update from 1.0.40 to 1.0.49 available! Run ./gradlew updateBuildScript
+Recommend replacing '4.19.0' with '4.19' for Eclipse JDT
+
+> Task :extractDependencyATs SKIPPED
+> Task :downloadVanillaJars SKIPPED
+> Task :generateForgeSrgMappings SKIPPED
+> Task :downloadFernflower SKIPPED
+> Task :processInjectedTagsResources NO-SOURCE
+> Task :processApiResources NO-SOURCE
+> Task :processMcLauncherResources NO-SOURCE
+> Task :processTestResources NO-SOURCE
+> Task :extractNatives2 UP-TO-DATE
+> Task :createMcLauncherFiles UP-TO-DATE
+> Task :spotlessInternalRegisterDependencies
+> Task :injectTags
+> Task :compileMcLauncherJava UP-TO-DATE
+> Task :mcLauncherClasses UP-TO-DATE
+> Task :checkstyleMcLauncher SKIPPED
+> Task :packageMcLauncher UP-TO-DATE
+> Task :spotlessMisc
+> Task :spotlessKotlin
+> Task :spotlessScala
+> Task :spotlessMiscCheck
+> Task :spotlessKotlinCheck
+> Task :spotlessScalaCheck
+> Task :sourcesJar
+> Task :mergeVanillaSidedJars SKIPPED
+> Task :deobfuscateMergedJarToSrg SKIPPED
+> Task :decompileSrgJar SKIPPED
+> Task :cleanupDecompSrgJar SKIPPED
+> Task :processResources
+> Task :patchDecompiledJar SKIPPED
+> Task :applySourceAccessTransformers SKIPPED
+> Task :remapDecompiledJar SKIPPED
+> Task :decompressDecompiledSources UP-TO-DATE
+> Task :processPatchedMcResources UP-TO-DATE
+> Task :compilePatchedMcJava UP-TO-DATE
+> Task :patchedMcClasses UP-TO-DATE
+> Task :checkstylePatchedMc SKIPPED
+> Task :compileApiJava NO-SOURCE
+> Task :apiClasses UP-TO-DATE
+> Task :checkstyleApi NO-SOURCE
+> Task :packagePatchedMc UP-TO-DATE
+> Task :processIdeVirtualMainResources SKIPPED
+> Task :compileInjectedTagsJava
+> Task :injectedTagsClasses
+> Task :checkstyleInjectedTags SKIPPED
+> Task :spotlessJava
+> Task :spotlessJavaCheck FAILED
+
+> Task :compileJava
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockDummySpeaker.java:27: error: cannot find symbol
+      super(Material.field_151575_d);
+                    ^
+  symbol:   variable field_151575_d
+  location: class net.minecraft.block.material.Material
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockDummySpeaker.java:28: error: cannot find symbol
+      this.func_149711_c(2.0F);
+          ^
+  symbol: method func_149711_c(float)
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockDummySpeaker.java:29: error: cannot find symbol
+      this.func_149752_b(10.0F);
+          ^
+  symbol: method func_149752_b(float)
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockDummySpeaker.java:30: error: cannot find symbol
+      this.func_149663_c("DummySpeaker");
+          ^
+  symbol: method func_149663_c(java.lang.String)
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockDummySpeaker.java:31: error: cannot find symbol
+      this.func_149672_a(Block.field_149766_f);
+                              ^
+  symbol:   variable field_149766_f
+  location: class net.minecraft.block.Block
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockDummySpeaker.java:36: error: cannot find symbol
+      sideIcon = ir.func_94245_a("dragonsradiomod:speaker_side");
+                   ^
+  symbol:   method func_94245_a(java.lang.String)
+  location: variable ir of type net.minecraft.client.renderer.texture.IIconRegister
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockDummySpeaker.java:37: error: cannot find symbol
+      rearIcon = ir.func_94245_a("dragonsradiomod:speaker_rear");
+                   ^
+  symbol:   method func_94245_a(java.lang.String)
+  location: variable ir of type net.minecraft.client.renderer.texture.IIconRegister
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockDummySpeaker.java:77: error: cannot find symbol
+      int l = MathHelper.func_76128_c((double)(par5EntityLiving.field_70177_z * 4.0F / 360.0F) + 0.5D) & 3;
+                                                               ^
+  symbol:   variable field_70177_z
+  location: variable par5EntityLiving of type net.minecraft.entity.EntityLivingBase
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockDummySpeaker.java:77: error: cannot find symbol
+      int l = MathHelper.func_76128_c((double)(par5EntityLiving.field_70177_z * 4.0F / 360.0F) + 0.5D) & 3;
+                        ^
+  symbol:   method func_76128_c(double)
+  location: class net.minecraft.util.MathHelper
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockDummySpeaker.java:78: error: cannot find symbol
+      par1World.func_72921_c(par2, par3, par4, l + 1, 2);
+               ^
+  symbol:   method func_72921_c(int,int,int,int,int)
+  location: variable par1World of type net.minecraft.world.World
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockRadio.java:25: error: eu.thesociety.DragonbornSR.DragonsRadioMod.Block.BlockRadio is not abstract and does not override abstract method createNewTileEntity(net.minecraft.world.World,int) in net.minecraft.block.ITileEntityProvider
+public class BlockRadio extends Block implements ITileEntityProvider {
+       ^
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockRadio.java:39: error: cannot find symbol
+      super(Material.field_151575_d);
+                    ^
+  symbol:   variable field_151575_d
+  location: class net.minecraft.block.material.Material
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockRadio.java:40: error: cannot find symbol
+      this.func_149711_c(2.0F);
+          ^
+  symbol: method func_149711_c(float)
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockRadio.java:41: error: cannot find symbol
+      this.func_149752_b(10.0F);
+          ^
+  symbol: method func_149752_b(float)
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockRadio.java:42: error: cannot find symbol
+      this.func_149663_c("Radio");
+          ^
+  symbol: method func_149663_c(java.lang.String)
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockRadio.java:43: error: cannot find symbol
+      this.func_149672_a(Block.field_149766_f);
+                              ^
+  symbol:   variable field_149766_f
+  location: class net.minecraft.block.Block
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockRadio.java:48: error: cannot find symbol
+      sideIcon = ir.func_94245_a("dragonsradiomod:radio_side");
+                   ^
+  symbol:   method func_94245_a(java.lang.String)
+  location: variable ir of type net.minecraft.client.renderer.texture.IIconRegister
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockRadio.java:49: error: cannot find symbol
+      rearIcon = ir.func_94245_a("dragonsradiomod:radio_rear");
+                   ^
+  symbol:   method func_94245_a(java.lang.String)
+  location: variable ir of type net.minecraft.client.renderer.texture.IIconRegister
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockRadio.java:99: error: cannot find symbol
+      TileEntityRadio ter = (TileEntityRadio)par1World.func_147438_o(par2, par3, par4);
+                                                      ^
+  symbol:   method func_147438_o(int,int,int)
+  location: variable par1World of type net.minecraft.world.World
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockRadio.java:101: error: cannot find symbol
+      Minecraft.func_71410_x().func_147108_a(this.raadio);
+               ^
+  symbol:   method func_71410_x()
+  location: class net.minecraft.client.Minecraft
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockRadio.java:105: error: cannot find symbol
+      int l = MathHelper.func_76128_c((double)(par5EntityLiving.field_70177_z * 4.0F / 360.0F) + 0.5D) & 3;
+                                                               ^
+  symbol:   variable field_70177_z
+  location: variable par5EntityLiving of type net.minecraft.entity.EntityLivingBase
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockRadio.java:105: error: cannot find symbol
+      int l = MathHelper.func_76128_c((double)(par5EntityLiving.field_70177_z * 4.0F / 360.0F) + 0.5D) & 3;
+                        ^
+  symbol:   method func_76128_c(double)
+  location: class net.minecraft.util.MathHelper
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockRadio.java:106: error: cannot find symbol
+      par1World.func_72921_c(par2, par3, par4, l + 1, 2);
+               ^
+  symbol:   method func_72921_c(int,int,int,int,int)
+  location: variable par1World of type net.minecraft.world.World
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockRadio.java:114: error: cannot find symbol
+      boolean flag = world.func_72864_z(i, j, k);
+                          ^
+  symbol:   method func_72864_z(int,int,int)
+  location: variable world of type net.minecraft.world.World
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockRadio.java:118: error: cannot find symbol
+         if (block.func_149744_f()) {
+                  ^
+  symbol:   method func_149744_f()
+  location: variable block of type net.minecraft.block.Block
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockRadio.java:121: error: cannot find symbol
+               tileEntity = MinecraftServer.func_71276_C().func_130014_f_().func_147438_o(i, j, k);
+                                           ^
+  symbol:   method func_71276_C()
+  location: class net.minecraft.server.MinecraftServer
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockRadio.java:123: error: cannot find symbol
+               tileEntity = FMLClientHandler.instance().getClient().field_71441_e.func_147438_o(i, j, k);
+                                                                   ^
+  symbol:   variable field_71441_e
+  location: class net.minecraft.client.Minecraft
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\GuiRadio.java:54: error: cannot find symbol
+      int k = (this.field_146294_l - this.gui_width) / 2;
+                   ^
+  symbol: variable field_146294_l
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\GuiRadio.java:55: error: cannot find symbol
+      int l = (this.field_146295_m - this.gui_height) / 2 + 30 - 5;
+                   ^
+  symbol: variable field_146295_m
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\GuiRadio.java:58: error: cannot find symbol
+      this.field_146297_k.field_71446_o.func_110577_a(new ResourceLocation("dragonsradiomod:textures/gui/gui_radio.png"));
+          ^
+  symbol: variable field_146297_k
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\GuiRadio.java:59: error: cannot find symbol
+      this.func_73729_b(k, l, 0, 0, this.gui_width, this.gui_height);
+          ^
+  symbol: method func_73729_b(int,int,int,int,int,int)
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\GuiRadio.java:62: error: cannot find symbol
+         ((DRMGuiButton)this.DRMbuttonList.get(k)).func_146112_a(this.field_146297_k, par1, par2);
+                                                                     ^
+  symbol: variable field_146297_k
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\GuiRadio.java:71: error: cannot find symbol
+      super.func_73869_a(par1, par2);
+           ^
+  symbol: method func_73869_a(char,int)
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\GuiRadio.java:79: error: cannot find symbol
+            if (guibutton.func_146116_c(this.field_146297_k, par1, par2)) {
+                                            ^
+  symbol: variable field_146297_k
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\GuiRadio.java:86: error: cannot find symbol
+               event.button.func_146113_a(this.field_146297_k.func_147118_V());
+                                              ^
+  symbol: variable field_146297_k
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\Gui\GuiRadio.java:88: error: cannot find symbol
+               if (this.equals(this.field_146297_k.field_71462_r)) {
+                                   ^
+  symbol: variable field_146297_k
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:67: error: cannot find symbol
+            this.player = new MP3Player(this.streamURL, this.world, this.field_145851_c, this.field_145848_d, this.field_145849_e);
+                                                                        ^
+  symbol: variable field_145851_c
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:67: error: cannot find symbol
+            this.player = new MP3Player(this.streamURL, this.world, this.field_145851_c, this.field_145848_d, this.field_145849_e);
+                                                                                             ^
+  symbol: variable field_145848_d
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:67: error: cannot find symbol
+            this.player = new MP3Player(this.streamURL, this.world, this.field_145851_c, this.field_145848_d, this.field_145849_e);
+                                                                                                                  ^
+  symbol: variable field_145849_e
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:94: error: cannot find symbol
+      super.func_145843_s();
+           ^
+  symbol: method func_145843_s()
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:109: error: cannot find symbol
+               Block sb = this.func_145831_w().func_147439_a((int)s.x, (int)s.y, (int)s.z);
+                              ^
+  symbol: method func_145831_w()
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:111: error: cannot find symbol
+                  if (this.func_145831_w().func_72938_d((int)s.x, (int)s.z).field_76636_d) {
+                          ^
+  symbol: method func_145831_w()
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:111: error: illegal start of type
+                  if (this.func_145831_w().func_72938_d((int)s.x, (int)s.z).field_76636_d) {
+                     ^
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:119: error: cannot find symbol
+         if (Minecraft.func_71410_x().field_71439_g != null && this.player != null && !this.func_145837_r()) {
+                      ^
+  symbol:   method func_71410_x()
+  location: class net.minecraft.client.Minecraft
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:119: error: cannot find symbol
+         if (Minecraft.func_71410_x().field_71439_g != null && this.player != null && !this.func_145837_r()) {
+                                                                                           ^
+  symbol: method func_145837_r()
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:145: error: cannot find symbol
+                  if (!(this.field_145850_b.func_147439_a((int)s.x, (int)s.y, (int)s.z) instanceof BlockSpeaker)) {
+                            ^
+  symbol: variable field_145850_b
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:146: error: cannot find symbol
+                     if (this.field_145850_b.func_72938_d((int)s.x, (int)s.z).field_76636_d) {
+                             ^
+  symbol: variable field_145850_b
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:146: error: illegal start of type
+                     if (this.field_145850_b.func_72938_d((int)s.x, (int)s.z).field_76636_d) {
+                        ^
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:158: error: cannot find symbol
+               PacketHandler.INSTANCE.sendToAll(new MessageTERadioBlock((double)this.field_145851_c, (double)this.field_145848_d, (double)this.field_145849_e, this.func_145831_w(), this.streamURL, this.isPlaying, this.volume, 1));
+                                                                                    ^
+  symbol: variable field_145851_c
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:158: error: cannot find symbol
+               PacketHandler.INSTANCE.sendToAll(new MessageTERadioBlock((double)this.field_145851_c, (double)this.field_145848_d, (double)this.field_145849_e, this.func_145831_w(), this.streamURL, this.isPlaying, this.volume, 1));
+                                                                                                                 ^
+  symbol: variable field_145848_d
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:158: error: cannot find symbol
+               PacketHandler.INSTANCE.sendToAll(new MessageTERadioBlock((double)this.field_145851_c, (double)this.field_145848_d, (double)this.field_145849_e, this.func_145831_w(), this.streamURL, this.isPlaying, this.volume, 1));
+                                                                                                                                              ^
+  symbol: variable field_145849_e
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:158: error: cannot find symbol
+               PacketHandler.INSTANCE.sendToAll(new MessageTERadioBlock((double)this.field_145851_c, (double)this.field_145848_d, (double)this.field_145849_e, this.func_145831_w(), this.streamURL, this.isPlaying, this.volume, 1));
+                                                                                                                                                                   ^
+  symbol: method func_145831_w()
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:170: error: cannot find symbol
+      super.func_145839_a(par1NBTTagCompound);
+           ^
+  symbol: method func_145839_a(net.minecraft.nbt.NBTTagCompound)
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:171: error: cannot find symbol
+      this.streamURL = par1NBTTagCompound.func_74779_i("streamurl");
+                                         ^
+  symbol:   method func_74779_i(java.lang.String)
+  location: variable par1NBTTagCompound of type net.minecraft.nbt.NBTTagCompound
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:172: error: cannot find symbol
+      this.volume = par1NBTTagCompound.func_74760_g("volume");
+                                      ^
+  symbol:   method func_74760_g(java.lang.String)
+  location: variable par1NBTTagCompound of type net.minecraft.nbt.NBTTagCompound
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:173: error: cannot find symbol
+      this.listenToRedstone = par1NBTTagCompound.func_74767_n("input");
+                                                ^
+  symbol:   method func_74767_n(java.lang.String)
+  location: variable par1NBTTagCompound of type net.minecraft.nbt.NBTTagCompound
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:174: error: cannot find symbol
+      this.redstoneInput = par1NBTTagCompound.func_74767_n("lastInput");
+                                             ^
+  symbol:   method func_74767_n(java.lang.String)
+  location: variable par1NBTTagCompound of type net.minecraft.nbt.NBTTagCompound
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:175: error: cannot find symbol
+      this.isPlaying = par1NBTTagCompound.func_74767_n("lastState");
+                                         ^
+  symbol:   method func_74767_n(java.lang.String)
+  location: variable par1NBTTagCompound of type net.minecraft.nbt.NBTTagCompound
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:176: error: cannot find symbol
+      this.speakersCount = par1NBTTagCompound.func_74762_e("speakersCount");
+                                             ^
+  symbol:   method func_74762_e(java.lang.String)
+  location: variable par1NBTTagCompound of type net.minecraft.nbt.NBTTagCompound
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:179: error: cannot find symbol
+         double x = par1NBTTagCompound.func_74769_h("speakerX" + i);
+                                      ^
+  symbol:   method func_74769_h(java.lang.String)
+  location: variable par1NBTTagCompound of type net.minecraft.nbt.NBTTagCompound
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:180: error: cannot find symbol
+         double y = par1NBTTagCompound.func_74769_h("speakerY" + i);
+                                      ^
+  symbol:   method func_74769_h(java.lang.String)
+  location: variable par1NBTTagCompound of type net.minecraft.nbt.NBTTagCompound
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:181: error: cannot find symbol
+         double z = par1NBTTagCompound.func_74769_h("speakerZ" + i);
+                                      ^
+  symbol:   method func_74769_h(java.lang.String)
+  location: variable par1NBTTagCompound of type net.minecraft.nbt.NBTTagCompound
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:182: error: cannot find symbol
+         this.addSpeaker(this.func_145831_w(), x, y, z);
+                             ^
+  symbol: method func_145831_w()
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:188: error: cannot find symbol
+      super.func_145841_b(par1NBTTagCompound);
+           ^
+  symbol: method func_145841_b(net.minecraft.nbt.NBTTagCompound)
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:189: error: cannot find symbol
+      par1NBTTagCompound.func_74778_a("streamurl", this.streamURL);
+                        ^
+  symbol:   method func_74778_a(java.lang.String,java.lang.String)
+  location: variable par1NBTTagCompound of type net.minecraft.nbt.NBTTagCompound
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:190: error: cannot find symbol
+      par1NBTTagCompound.func_74776_a("volume", this.volume);
+                        ^
+  symbol:   method func_74776_a(java.lang.String,float)
+  location: variable par1NBTTagCompound of type net.minecraft.nbt.NBTTagCompound
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:191: error: cannot find symbol
+      par1NBTTagCompound.func_74757_a("input", this.listenToRedstone);
+                        ^
+  symbol:   method func_74757_a(java.lang.String,boolean)
+  location: variable par1NBTTagCompound of type net.minecraft.nbt.NBTTagCompound
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:192: error: cannot find symbol
+      par1NBTTagCompound.func_74757_a("lastInput", this.redstoneInput);
+                        ^
+  symbol:   method func_74757_a(java.lang.String,boolean)
+  location: variable par1NBTTagCompound of type net.minecraft.nbt.NBTTagCompound
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:193: error: cannot find symbol
+      par1NBTTagCompound.func_74757_a("lastState", this.isPlaying);
+                        ^
+  symbol:   method func_74757_a(java.lang.String,boolean)
+  location: variable par1NBTTagCompound of type net.minecraft.nbt.NBTTagCompound
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:194: error: cannot find symbol
+      par1NBTTagCompound.func_74768_a("speakersCount", this.speakers.size());
+                        ^
+  symbol:   method func_74768_a(java.lang.String,int)
+  location: variable par1NBTTagCompound of type net.minecraft.nbt.NBTTagCompound
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:197: error: cannot find symbol
+         par1NBTTagCompound.func_74780_a("speakerX" + i, ((Speaker)this.speakers.get(i)).x);
+                           ^
+  symbol:   method func_74780_a(java.lang.String,double)
+  location: variable par1NBTTagCompound of type net.minecraft.nbt.NBTTagCompound
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:198: error: cannot find symbol
+         par1NBTTagCompound.func_74780_a("speakerY" + i, ((Speaker)this.speakers.get(i)).y);
+                           ^
+  symbol:   method func_74780_a(java.lang.String,double)
+  location: variable par1NBTTagCompound of type net.minecraft.nbt.NBTTagCompound
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:199: error: cannot find symbol
+         par1NBTTagCompound.func_74780_a("speakerZ" + i, ((Speaker)this.speakers.get(i)).z);
+                           ^
+  symbol:   method func_74780_a(java.lang.String,double)
+  location: variable par1NBTTagCompound of type net.minecraft.nbt.NBTTagCompound
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:209: error: cannot find symbol
+         PacketHandler.INSTANCE.sendToDimension(new MessageTERadioBlock((double)this.field_145851_c, (double)this.field_145848_d, (double)this.field_145849_e, this.field_145850_b, "", false, 1.0F, 15, s.x, s.y, s.z), this.func_145831_w().field_73011_w.field_76574_g);
+                                                                                    ^
+  symbol: variable field_145851_c
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:209: error: cannot find symbol
+         PacketHandler.INSTANCE.sendToDimension(new MessageTERadioBlock((double)this.field_145851_c, (double)this.field_145848_d, (double)this.field_145849_e, this.field_145850_b, "", false, 1.0F, 15, s.x, s.y, s.z), this.func_145831_w().field_73011_w.field_76574_g);
+                                                                                                                 ^
+  symbol: variable field_145848_d
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:209: error: cannot find symbol
+         PacketHandler.INSTANCE.sendToDimension(new MessageTERadioBlock((double)this.field_145851_c, (double)this.field_145848_d, (double)this.field_145849_e, this.field_145850_b, "", false, 1.0F, 15, s.x, s.y, s.z), this.func_145831_w().field_73011_w.field_76574_g);
+                                                                                                                                              ^
+  symbol: variable field_145849_e
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:209: error: cannot find symbol
+         PacketHandler.INSTANCE.sendToDimension(new MessageTERadioBlock((double)this.field_145851_c, (double)this.field_145848_d, (double)this.field_145849_e, this.field_145850_b, "", false, 1.0F, 15, s.x, s.y, s.z), this.func_145831_w().field_73011_w.field_76574_g);
+                                                                                                                                                                   ^
+  symbol: variable field_145850_b
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:209: error: cannot find symbol
+         PacketHandler.INSTANCE.sendToDimension(new MessageTERadioBlock((double)this.field_145851_c, (double)this.field_145848_d, (double)this.field_145849_e, this.field_145850_b, "", false, 1.0F, 15, s.x, s.y, s.z), this.func_145831_w().field_73011_w.field_76574_g);
+                                                                                                                                                                                                                             ^
+  symbol: method func_145831_w()
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:212: error: incompatible types: boolean cannot be converted to int
+      int mode = true;
+                 ^
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:214: error: incompatible types: boolean cannot be converted to int
+         mode = true;
+                ^
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:233: error: cannot find symbol
+      return w.func_147439_a(x, y, z) instanceof BlockSpeaker;
+              ^
+  symbol:   method func_147439_a(int,int,int)
+  location: variable w of type net.minecraft.world.World
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:276: error: cannot find symbol
+      float closest = (float)this.func_145835_a(Minecraft.func_71410_x().field_71439_g.field_70165_t, Minecraft.func_71410_x().field_71439_g.field_70163_u, Minecraft.func_71410_x().field_71439_g.field_70161_v);
+                                                         ^
+  symbol:   method func_71410_x()
+  location: class net.minecraft.client.Minecraft
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:276: error: cannot find symbol
+      float closest = (float)this.func_145835_a(Minecraft.func_71410_x().field_71439_g.field_70165_t, Minecraft.func_71410_x().field_71439_g.field_70163_u, Minecraft.func_71410_x().field_71439_g.field_70161_v);
+                                                                                                               ^
+  symbol:   method func_71410_x()
+  location: class net.minecraft.client.Minecraft
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:276: error: cannot find symbol
+      float closest = (float)this.func_145835_a(Minecraft.func_71410_x().field_71439_g.field_70165_t, Minecraft.func_71410_x().field_71439_g.field_70163_u, Minecraft.func_71410_x().field_71439_g.field_70161_v);
+                                                                                                                                                                     ^
+  symbol:   method func_71410_x()
+  location: class net.minecraft.client.Minecraft
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\TileEntity\TileEntityRadio.java:282: error: cannot find symbol
+            float distance = (float)Math.pow(Minecraft.func_71410_x().field_71439_g.func_70011_f(s.x, s.y, s.z), 2.0D);
+                                                      ^
+  symbol:   method func_71410_x()
+  location: class net.minecraft.client.Minecraft
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\player\MP3Player.java:44: error: cannot find symbol
+         FMLClientHandler.instance().getClient().field_71439_g.func_145747_a(new ChatComponentTranslation("msg.invalid_link", new Object[0]));
+                                                ^
+  symbol:   variable field_71439_g
+  location: class net.minecraft.client.Minecraft
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\player\DAdvancedPlayer.java:45: error: cannot find symbol
+      this.mc = Minecraft.func_71410_x();
+                         ^
+  symbol:   method func_71410_x()
+  location: class net.minecraft.client.Minecraft
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\player\DAdvancedPlayer.java:125: error: cannot find symbol
+                        samples[samp] = (short)((int)((float)samples[samp] * this.volume * this.mc.field_71474_y.func_151438_a(SoundCategory.RECORDS) * this.mc.field_71474_y.func_151438_a(SoundCategory.MASTER)));
+                                                                                                  ^
+  symbol:   variable field_71474_y
+  location: variable mc of type net.minecraft.client.Minecraft
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\player\DAdvancedPlayer.java:125: error: cannot find symbol
+                        samples[samp] = (short)((int)((float)samples[samp] * this.volume * this.mc.field_71474_y.func_151438_a(SoundCategory.RECORDS) * this.mc.field_71474_y.func_151438_a(SoundCategory.MASTER)));
+                                                                                                                                                               ^
+  symbol:   variable field_71474_y
+  location: variable mc of type net.minecraft.client.Minecraft
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\javazoom\jl\decoder\Bitstream.java:33: error: variable in is already defined in constructor Bitstream(java.io.InputStream)
+         InputStream in = new BufferedInputStream(in);
+                     ^
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\javazoom\jl\decoder\Bitstream.java:242: error: incompatible types: boolean cannot be converted to int
+      int numread = false;
+                    ^
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\javazoom\jl\decoder\Bitstream.java:243: error: variable numread is already defined in method read_frame_data(int)
+      int numread = this.readFully(this.frame_bytes, 0, bytesize);
+          ^
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\javazoom\jl\decoder\Bitstream.java:256: error: incompatible types: boolean cannot be converted to int
+         int convert = false;
+                       ^
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\javazoom\jl\decoder\Bitstream.java:257: error: incompatible types: boolean cannot be converted to byte
+         byte b0 = false;
+                   ^
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\javazoom\jl\decoder\Bitstream.java:261: error: variable b0 is already defined in method parse_frame()
+         byte b0 = byteread[k];
+              ^
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\javazoom\jl\decoder\Bitstream.java:282: error: incompatible types: boolean cannot be converted to int
+      int returnvalue = false;
+                        ^
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\javazoom\jl\decoder\Bitstream.java:288: error: variable returnvalue is already defined in method get_bits(int)
+      int returnvalue;
+          ^
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\javazoom\jl\decoder\Header.java:179: error: incompatible types: boolean cannot be converted to int
+      int offset = false;
+                   ^
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\javazoom\jl\decoder\Header.java:180: error: variable offset is already defined in method parseVBR(byte[])
+      byte offset;
+           ^
+C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\javazoom\jl\decoder\Header.java:204: error: variable length is already defined in method parseVBR(byte[])
+            int length = length + flags.length;
+                ^
+Note: C:\UM\NEIDS\DragonsRadio_Restored\src\main\java\javazoom\jl\converter\RiffFile.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+100 errors
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///C:/UM/NEIDS/DragonsRadio_Restored/build/reports/problems/problems-report.html
+
+FAILURE: Build completed with 2 failures.
+
+1: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':spotlessJavaCheck'.
+> The following files had format violations:
+      src\main\java\eu\thesociety\DragonbornSR\DragonsRadioMod\Block\BlockDummySpeaker.java
+          @@ -1,7 +1,5 @@
+           package·eu.thesociety.DragonbornSR.DragonsRadioMod.Block;
+           
+          -import·cpw.mods.fml.relauncher.Side;
+          -import·cpw.mods.fml.relauncher.SideOnly;
+           import·net.minecraft.block.Block;
+           import·net.minecraft.block.material.Material;
+           import·net.minecraft.client.renderer.texture.IIconRegister;
+          @@ -11,70 +9,75 @@
+           import·net.minecraft.util.MathHelper;
+           import·net.minecraft.world.World;
+           
+          +import·cpw.mods.fml.relauncher.Side;
+          +import·cpw.mods.fml.relauncher.SideOnly;
+          +
+           public·class·BlockDummySpeaker·extends·Block·{
+          -···@SideOnly(Side.CLIENT)
+          -···public·static·IIcon·topIcon;
+          -···@SideOnly(Side.CLIENT)
+          -···public·static·IIcon·bottomIcon;
+          -···@SideOnly(Side.CLIENT)
+          -···public·static·IIcon·sideIcon;
+          -···@SideOnly(Side.CLIENT)
+          -···public·static·IIcon·rearIcon;
+          -···@SideOnly(Side.CLIENT)
+          -···public·static·IIcon·backIcon;
+           
+          -···public·BlockDummySpeaker()·{
+          -······super(Material.field_151575_d);
+          -······this.func_149711_c(2.0F);
+          -······this.func_149752_b(10.0F);
+          -······this.func_149663_c("DummySpeaker");
+          -······this.func_149672_a(Block.field_149766_f);
+          -···}
+          +····@SideOnly(Side.CLIENT)
+          +····public·static·IIcon·topIcon;
+          +····@SideOnly(Side.CLIENT)
+          +····public·static·IIcon·bottomIcon;
+          +····@SideOnly(Side.CLIENT)
+          +····public·static·IIcon·sideIcon;
+          +····@SideOnly(Side.CLIENT)
+          +····public·static·IIcon·rearIcon;
+          +····@SideOnly(Side.CLIENT)
+          +····public·static·IIcon·backIcon;
+           
+          -···@SideOnly(Side.CLIENT)
+          -···public·void·func_149651_a(IIconRegister·ir)·{
+          -······sideIcon·=·ir.func_94245_a("dragonsradiomod:speaker_side");
+          -······rearIcon·=·ir.func_94245_a("dragonsradiomod:speaker_rear");
+      ... (92 more lines that didn't fit)
+  Violations also present in 75 other files.
+  Run 'gradlew.bat :spotlessApply' to fix these violations.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+
+* Try:
+> Run with --scan to get full insights.
+==============================================================================
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 47s
+22 actionable tasks: 14 executed, 8 up-to-date
+Configuration cache entry stored.

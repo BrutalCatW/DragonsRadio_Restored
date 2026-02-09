@@ -1,0 +1,16 @@
+[
+{
+  "modid": "DragonsRadioMod",
+  "name": "Dragon's Radio Mod",
+  "description": "Play internet radio streams in Minecraft!",
+  "version": "1.7.1",
+  "mcversion": "1.7.10",
+  "url": "thesociety.eu",
+  "updateUrl": "",
+  "authorList": ["DragonbornSR", "Vulgarel"],
+  "credits": "DragonbornSR and Vulgarel",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
