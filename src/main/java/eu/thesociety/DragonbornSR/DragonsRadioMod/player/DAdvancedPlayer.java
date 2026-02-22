@@ -165,7 +165,7 @@ public class DAdvancedPlayer {
     }
 
     private DPlayBackEvent createEvent(AudioDevice dev, int id) {
-        return new DPlayBackEvent(this, id, dev.getPosition());
+        return new DPlayBackEvent(this, id, dev != null ? dev.getPosition() : 0);
     }
 
     public void setPlayBackListener(DPlaybackListener listener) {
