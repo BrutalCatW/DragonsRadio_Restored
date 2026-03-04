@@ -259,7 +259,7 @@ public class TileEntityRadio extends TileEntity {
     }
 
     public int addSpeaker(World w, double x, double y, double z) {
-        if (this.speakers.size() >= 10) {
+        if (this.speakers.size() >= 30) {
             return 1;
         } else {
             Iterator var8 = this.speakers.iterator();
@@ -279,7 +279,7 @@ public class TileEntityRadio extends TileEntity {
     }
 
     public int canAddSpeaker(World w, double x, double y, double z) {
-        if (this.speakers.size() >= 10) {
+        if (this.speakers.size() >= 30) {
             return 1;
         } else {
             Iterator var8 = this.speakers.iterator();
